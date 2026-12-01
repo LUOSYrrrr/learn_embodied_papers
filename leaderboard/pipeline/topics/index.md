@@ -2,59 +2,59 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-11-30 01:29 UTC
-- Total indexed papers: 6005
+- Last updated: 2026-12-01 09:02 UTC
+- Total indexed papers: 6181
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
 ## Total Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936) | 2026-11-25 | missing | 1.000 |
-| 2 | [Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](https://arxiv.org/abs/2611.34914) | 2026-11-25 | missing | 1.000 |
-| 3 | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884) | 2026-11-25 | missing | 1.000 |
-| 4 | [RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies](https://arxiv.org/abs/2611.34864) | 2026-11-25 | missing | 1.000 |
-| 5 | [HOG-WAM: Improving Visual Robustness through Future Gradient Prediction](https://arxiv.org/abs/2611.34811) | 2026-11-25 | missing | 1.000 |
-| 6 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) | 2026-11-25 | missing | 1.000 |
-| 7 | [A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models](https://arxiv.org/abs/2611.34698) | 2026-11-25 | missing | 1.000 |
-| 8 | [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | 2026-11-25 | missing | 1.000 |
-| 9 | [Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655) | 2026-11-25 | missing | 1.000 |
-| 10 | [Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics](https://arxiv.org/abs/2611.34644) | 2026-11-25 | missing | 1.000 |
-| 11 | [Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models](https://arxiv.org/abs/2611.34614) | 2026-11-25 | missing | 1.000 |
-| 12 | [M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation](https://arxiv.org/abs/2611.34560) | 2026-11-25 | missing | 1.000 |
-| 13 | [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) | 2026-11-25 | missing | 1.000 |
-| 14 | [Long-Horizon Planning with Latent World Models via Graph Anchors](https://arxiv.org/abs/2611.34509) | 2026-11-25 | missing | 1.000 |
-| 15 | [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) | 2026-11-25 | missing | 1.000 |
-| 16 | [Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model](https://arxiv.org/abs/2611.34435) | 2026-11-25 | missing | 1.000 |
-| 17 | [Can Visual World Models See Force?](https://arxiv.org/abs/2611.34422) | 2026-11-25 | missing | 1.000 |
-| 18 | [One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation](https://arxiv.org/abs/2611.34360) | 2026-11-25 | missing | 1.000 |
-| 19 | [Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion](https://arxiv.org/abs/2611.34352) | 2026-11-25 | missing | 1.000 |
-| 20 | [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](https://arxiv.org/abs/2611.34302) | 2026-11-25 | missing | 1.000 |
+| 1 | [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](https://arxiv.org/abs/2611.41908) | 2026-11-30 | missing | 1.000 |
+| 2 | [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](https://arxiv.org/abs/2611.41903) | 2026-11-30 | missing | 1.000 |
+| 3 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2026-11-30 | missing | 1.000 |
+| 4 | [ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions](https://arxiv.org/abs/2611.41794) | 2026-11-30 | missing | 1.000 |
+| 5 | [Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://arxiv.org/abs/2611.41771) | 2026-11-30 | missing | 1.000 |
+| 6 | [WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation](https://arxiv.org/abs/2611.41757) | 2026-11-30 | missing | 1.000 |
+| 7 | [Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections](https://arxiv.org/abs/2611.41730) | 2026-11-30 | missing | 1.000 |
+| 8 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026-11-30 | missing | 1.000 |
+| 9 | [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2026-11-30 | missing | 1.000 |
+| 10 | [Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals](https://arxiv.org/abs/2611.41679) | 2026-11-30 | missing | 1.000 |
+| 11 | [RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672) | 2026-11-30 | missing | 1.000 |
+| 12 | [Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study](https://arxiv.org/abs/2611.41666) | 2026-11-30 | missing | 1.000 |
+| 13 | [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) | 2026-11-30 | missing | 1.000 |
+| 14 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2026-11-30 | missing | 1.000 |
+| 15 | [MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation](https://arxiv.org/abs/2611.41642) | 2026-11-30 | missing | 1.000 |
+| 16 | [Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA](https://arxiv.org/abs/2611.41640) | 2026-11-30 | missing | 1.000 |
+| 17 | [SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models](https://arxiv.org/abs/2611.41634) | 2026-11-30 | missing | 1.000 |
+| 18 | [Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret](https://arxiv.org/abs/2611.41627) | 2026-11-30 | missing | 1.000 |
+| 19 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603) | 2026-11-30 | missing | 1.000 |
+| 20 | [SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning](https://arxiv.org/abs/2611.41502) | 2026-11-30 | missing | 1.000 |
 
 ## Hot Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/abs/2611.34936) | 2026-11-25 | missing | 0.997 |
-| 2 | [Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](https://arxiv.org/abs/2611.34914) | 2026-11-25 | missing | 0.997 |
-| 3 | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884) | 2026-11-25 | missing | 0.997 |
-| 4 | [RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies](https://arxiv.org/abs/2611.34864) | 2026-11-25 | missing | 0.997 |
-| 5 | [HOG-WAM: Improving Visual Robustness through Future Gradient Prediction](https://arxiv.org/abs/2611.34811) | 2026-11-25 | missing | 0.997 |
-| 6 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) | 2026-11-25 | missing | 0.997 |
-| 7 | [A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models](https://arxiv.org/abs/2611.34698) | 2026-11-25 | missing | 0.997 |
-| 8 | [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | 2026-11-25 | missing | 0.997 |
-| 9 | [Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655) | 2026-11-25 | missing | 0.997 |
-| 10 | [Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics](https://arxiv.org/abs/2611.34644) | 2026-11-25 | missing | 0.997 |
-| 11 | [Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models](https://arxiv.org/abs/2611.34614) | 2026-11-25 | missing | 0.997 |
-| 12 | [M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation](https://arxiv.org/abs/2611.34560) | 2026-11-25 | missing | 0.997 |
-| 13 | [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) | 2026-11-25 | missing | 0.997 |
-| 14 | [Long-Horizon Planning with Latent World Models via Graph Anchors](https://arxiv.org/abs/2611.34509) | 2026-11-25 | missing | 0.997 |
-| 15 | [HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449) | 2026-11-25 | missing | 0.997 |
-| 16 | [Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model](https://arxiv.org/abs/2611.34435) | 2026-11-25 | missing | 0.997 |
-| 17 | [Can Visual World Models See Force?](https://arxiv.org/abs/2611.34422) | 2026-11-25 | missing | 0.997 |
-| 18 | [One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation](https://arxiv.org/abs/2611.34360) | 2026-11-25 | missing | 0.997 |
-| 19 | [Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion](https://arxiv.org/abs/2611.34352) | 2026-11-25 | missing | 0.997 |
-| 20 | [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](https://arxiv.org/abs/2611.34302) | 2026-11-25 | missing | 0.997 |
+| 1 | [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](https://arxiv.org/abs/2611.41908) | 2026-11-30 | missing | 1.000 |
+| 2 | [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](https://arxiv.org/abs/2611.41903) | 2026-11-30 | missing | 1.000 |
+| 3 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2026-11-30 | missing | 1.000 |
+| 4 | [ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions](https://arxiv.org/abs/2611.41794) | 2026-11-30 | missing | 1.000 |
+| 5 | [Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://arxiv.org/abs/2611.41771) | 2026-11-30 | missing | 1.000 |
+| 6 | [WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation](https://arxiv.org/abs/2611.41757) | 2026-11-30 | missing | 1.000 |
+| 7 | [Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections](https://arxiv.org/abs/2611.41730) | 2026-11-30 | missing | 1.000 |
+| 8 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026-11-30 | missing | 1.000 |
+| 9 | [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2026-11-30 | missing | 1.000 |
+| 10 | [Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals](https://arxiv.org/abs/2611.41679) | 2026-11-30 | missing | 1.000 |
+| 11 | [RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672) | 2026-11-30 | missing | 1.000 |
+| 12 | [Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study](https://arxiv.org/abs/2611.41666) | 2026-11-30 | missing | 1.000 |
+| 13 | [RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation](https://arxiv.org/abs/2611.41658) | 2026-11-30 | missing | 1.000 |
+| 14 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2026-11-30 | missing | 1.000 |
+| 15 | [MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation](https://arxiv.org/abs/2611.41642) | 2026-11-30 | missing | 1.000 |
+| 16 | [Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA](https://arxiv.org/abs/2611.41640) | 2026-11-30 | missing | 1.000 |
+| 17 | [SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models](https://arxiv.org/abs/2611.41634) | 2026-11-30 | missing | 1.000 |
+| 18 | [Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret](https://arxiv.org/abs/2611.41627) | 2026-11-30 | missing | 1.000 |
+| 19 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603) | 2026-11-30 | missing | 1.000 |
+| 20 | [SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning](https://arxiv.org/abs/2611.41502) | 2026-11-30 | missing | 1.000 |
 
 ## Rebuild
 
