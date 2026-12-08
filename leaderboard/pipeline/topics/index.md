@@ -2,59 +2,59 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-12-07 01:21 UTC
-- Total indexed papers: 6352
+- Last updated: 2026-12-08 06:30 UTC
+- Total indexed papers: 6473
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
 ## Total Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308) | 2026-12-03 | missing | 1.000 |
-| 2 | [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306) | 2026-12-03 | missing | 1.000 |
-| 3 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301) | 2026-12-03 | missing | 1.000 |
-| 4 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289) | 2026-12-03 | missing | 1.000 |
-| 5 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) | 2026-12-03 | missing | 1.000 |
-| 6 | [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | 2026-12-03 | missing | 1.000 |
-| 7 | [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185) | 2026-12-03 | missing | 1.000 |
-| 8 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2026-12-03 | missing | 1.000 |
-| 9 | [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153) | 2026-12-03 | missing | 1.000 |
-| 10 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147) | 2026-12-03 | missing | 1.000 |
-| 11 | [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133) | 2026-12-03 | missing | 1.000 |
-| 12 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076) | 2026-12-03 | missing | 1.000 |
-| 13 | [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067) | 2026-12-03 | missing | 1.000 |
-| 14 | [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043) | 2026-12-03 | missing | 1.000 |
-| 15 | [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007) | 2026-12-03 | missing | 1.000 |
-| 16 | [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977) | 2026-12-03 | missing | 1.000 |
-| 17 | [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971) | 2026-12-03 | missing | 1.000 |
-| 18 | [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](https://arxiv.org/abs/2612.05956) | 2026-12-03 | missing | 1.000 |
-| 19 | [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](https://arxiv.org/abs/2612.05836) | 2026-12-03 | missing | 1.000 |
-| 20 | [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) | 2026-12-03 | missing | 1.000 |
+| 1 | [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940) | 2026-12-07 | missing | 1.000 |
+| 2 | [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741) | 2026-12-07 | missing | 1.000 |
+| 3 | [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702) | 2026-12-07 | missing | 1.000 |
+| 4 | [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation](https://arxiv.org/abs/2612.10615) | 2026-12-07 | missing | 1.000 |
+| 5 | [AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases](https://arxiv.org/abs/2612.10606) | 2026-12-07 | missing | 1.000 |
+| 6 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | 2026-12-07 | missing | 1.000 |
+| 7 | [Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove](https://arxiv.org/abs/2612.10550) | 2026-12-07 | missing | 1.000 |
+| 8 | [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501) | 2026-12-07 | missing | 1.000 |
+| 9 | [DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation](https://arxiv.org/abs/2612.10500) | 2026-12-07 | missing | 1.000 |
+| 10 | [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | 2026-12-07 | missing | 1.000 |
+| 11 | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458) | 2026-12-07 | missing | 1.000 |
+| 12 | [Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](https://arxiv.org/abs/2612.10446) | 2026-12-07 | missing | 1.000 |
+| 13 | [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434) | 2026-12-07 | missing | 1.000 |
+| 14 | [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401) | 2026-12-07 | missing | 1.000 |
+| 15 | [VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning](https://arxiv.org/abs/2612.10381) | 2026-12-07 | missing | 1.000 |
+| 16 | [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](https://arxiv.org/abs/2612.10340) | 2026-12-07 | missing | 1.000 |
+| 17 | [Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding](https://arxiv.org/abs/2612.10332) | 2026-12-07 | missing | 1.000 |
+| 18 | [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | 2026-12-07 | missing | 1.000 |
+| 19 | [Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments](https://arxiv.org/abs/2612.10315) | 2026-12-07 | missing | 1.000 |
+| 20 | [Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning](https://arxiv.org/abs/2612.10306) | 2026-12-07 | missing | 1.000 |
 
 ## Hot Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308) | 2026-12-03 | missing | 0.998 |
-| 2 | [DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://arxiv.org/abs/2612.06306) | 2026-12-03 | missing | 0.998 |
-| 3 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301) | 2026-12-03 | missing | 0.998 |
-| 4 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289) | 2026-12-03 | missing | 0.998 |
-| 5 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) | 2026-12-03 | missing | 0.998 |
-| 6 | [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | 2026-12-03 | missing | 0.998 |
-| 7 | [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185) | 2026-12-03 | missing | 0.998 |
-| 8 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2026-12-03 | missing | 0.998 |
-| 9 | [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153) | 2026-12-03 | missing | 0.998 |
-| 10 | [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147) | 2026-12-03 | missing | 0.998 |
-| 11 | [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133) | 2026-12-03 | missing | 0.998 |
-| 12 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076) | 2026-12-03 | missing | 0.998 |
-| 13 | [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067) | 2026-12-03 | missing | 0.998 |
-| 14 | [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043) | 2026-12-03 | missing | 0.998 |
-| 15 | [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007) | 2026-12-03 | missing | 0.998 |
-| 16 | [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977) | 2026-12-03 | missing | 0.998 |
-| 17 | [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971) | 2026-12-03 | missing | 0.998 |
-| 18 | [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](https://arxiv.org/abs/2612.05956) | 2026-12-03 | missing | 0.998 |
-| 19 | [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](https://arxiv.org/abs/2612.05836) | 2026-12-03 | missing | 0.998 |
-| 20 | [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) | 2026-12-03 | missing | 0.998 |
+| 1 | [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940) | 2026-12-07 | missing | 1.000 |
+| 2 | [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741) | 2026-12-07 | missing | 1.000 |
+| 3 | [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702) | 2026-12-07 | missing | 1.000 |
+| 4 | [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation](https://arxiv.org/abs/2612.10615) | 2026-12-07 | missing | 1.000 |
+| 5 | [AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases](https://arxiv.org/abs/2612.10606) | 2026-12-07 | missing | 1.000 |
+| 6 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | 2026-12-07 | missing | 1.000 |
+| 7 | [Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove](https://arxiv.org/abs/2612.10550) | 2026-12-07 | missing | 1.000 |
+| 8 | [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501) | 2026-12-07 | missing | 1.000 |
+| 9 | [DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation](https://arxiv.org/abs/2612.10500) | 2026-12-07 | missing | 1.000 |
+| 10 | [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | 2026-12-07 | missing | 1.000 |
+| 11 | [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/abs/2612.10458) | 2026-12-07 | missing | 1.000 |
+| 12 | [Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](https://arxiv.org/abs/2612.10446) | 2026-12-07 | missing | 1.000 |
+| 13 | [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434) | 2026-12-07 | missing | 1.000 |
+| 14 | [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401) | 2026-12-07 | missing | 0.999 |
+| 15 | [VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning](https://arxiv.org/abs/2612.10381) | 2026-12-07 | missing | 0.999 |
+| 16 | [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](https://arxiv.org/abs/2612.10340) | 2026-12-07 | missing | 0.999 |
+| 17 | [Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding](https://arxiv.org/abs/2612.10332) | 2026-12-07 | missing | 0.999 |
+| 18 | [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | 2026-12-07 | missing | 0.999 |
+| 19 | [Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments](https://arxiv.org/abs/2612.10315) | 2026-12-07 | missing | 0.999 |
+| 20 | [Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning](https://arxiv.org/abs/2612.10306) | 2026-12-07 | missing | 0.999 |
 
 ## Rebuild
 
