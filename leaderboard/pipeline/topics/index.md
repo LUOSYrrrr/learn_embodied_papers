@@ -2,59 +2,59 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-12-09 04:13 UTC
-- Total indexed papers: 6543
+- Last updated: 2026-12-10 08:28 UTC
+- Total indexed papers: 6594
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
 ## Total Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling](https://arxiv.org/abs/2612.13580) | 2026-12-08 | missing | 1.000 |
-| 2 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532) | 2026-12-08 | missing | 1.000 |
-| 3 | [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513) | 2026-12-08 | missing | 1.000 |
-| 4 | [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) | 2026-12-08 | missing | 1.000 |
-| 5 | [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](https://arxiv.org/abs/2612.13438) | 2026-12-08 | missing | 1.000 |
-| 6 | [PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404) | 2026-12-08 | missing | 1.000 |
-| 7 | [A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games](https://arxiv.org/abs/2612.13376) | 2026-12-08 | missing | 1.000 |
-| 8 | [WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos](https://arxiv.org/abs/2612.13359) | 2026-12-08 | missing | 1.000 |
-| 9 | [What Do Continual World Action Models Actually Forget?](https://arxiv.org/abs/2612.13298) | 2026-12-08 | missing | 1.000 |
-| 10 | [Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training](https://arxiv.org/abs/2612.13296) | 2026-12-08 | missing | 1.000 |
-| 11 | [Height-Aware World Modeling for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.13264) | 2026-12-08 | missing | 1.000 |
-| 12 | [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](https://arxiv.org/abs/2612.13258) | 2026-12-08 | missing | 1.000 |
-| 13 | [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) | 2026-12-08 | missing | 1.000 |
-| 14 | [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192) | 2026-12-08 | missing | 1.000 |
-| 15 | [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170) | 2026-12-08 | missing | 1.000 |
-| 16 | [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120) | 2026-12-08 | missing | 1.000 |
-| 17 | [ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049) | 2026-12-08 | missing | 1.000 |
-| 18 | [MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](https://arxiv.org/abs/2612.13011) | 2026-12-08 | missing | 1.000 |
-| 19 | [PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience](https://arxiv.org/abs/2612.13002) | 2026-12-08 | missing | 1.000 |
-| 20 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) | 2026-12-08 | missing | 1.000 |
+| 1 | [Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351) | 2026-12-09 | missing | 1.000 |
+| 2 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | 2026-12-09 | missing | 1.000 |
+| 3 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277) | 2026-12-09 | missing | 1.000 |
+| 4 | [RoboExam: A Shared-Task Benchmark for Robotic Components and Systems](https://arxiv.org/abs/2612.15228) | 2026-12-09 | missing | 1.000 |
+| 5 | [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](https://arxiv.org/abs/2612.15210) | 2026-12-09 | missing | 1.000 |
+| 6 | [Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208) | 2026-12-09 | missing | 1.000 |
+| 7 | [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199) | 2026-12-09 | missing | 1.000 |
+| 8 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | 2026-12-09 | missing | 1.000 |
+| 9 | [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069) | 2026-12-09 | missing | 1.000 |
+| 10 | [MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies](https://arxiv.org/abs/2612.14899) | 2026-12-09 | missing | 1.000 |
+| 11 | [PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886) | 2026-12-09 | missing | 1.000 |
+| 12 | [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](https://arxiv.org/abs/2612.14879) | 2026-12-09 | missing | 1.000 |
+| 13 | [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847) | 2026-12-09 | missing | 1.000 |
+| 14 | [PAD-WAM: Predict As Needed in World Action Model](https://arxiv.org/abs/2612.14844) | 2026-12-09 | missing | 1.000 |
+| 15 | [CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation](https://arxiv.org/abs/2612.14830) | 2026-12-09 | missing | 1.000 |
+| 16 | [FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation](https://arxiv.org/abs/2612.14717) | 2026-12-09 | missing | 1.000 |
+| 17 | [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) | 2026-12-09 | missing | 1.000 |
+| 18 | [DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions](https://arxiv.org/abs/2612.14623) | 2026-12-09 | missing | 1.000 |
+| 19 | [Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping](https://arxiv.org/abs/2612.14616) | 2026-12-09 | missing | 1.000 |
+| 20 | [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://arxiv.org/abs/2612.14607) | 2026-12-09 | missing | 1.000 |
 
 ## Hot Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling](https://arxiv.org/abs/2612.13580) | 2026-12-08 | missing | 1.000 |
-| 2 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532) | 2026-12-08 | missing | 1.000 |
-| 3 | [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513) | 2026-12-08 | missing | 1.000 |
-| 4 | [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) | 2026-12-08 | missing | 1.000 |
-| 5 | [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](https://arxiv.org/abs/2612.13438) | 2026-12-08 | missing | 1.000 |
-| 6 | [PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404) | 2026-12-08 | missing | 1.000 |
-| 7 | [A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games](https://arxiv.org/abs/2612.13376) | 2026-12-08 | missing | 1.000 |
-| 8 | [WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos](https://arxiv.org/abs/2612.13359) | 2026-12-08 | missing | 1.000 |
-| 9 | [What Do Continual World Action Models Actually Forget?](https://arxiv.org/abs/2612.13298) | 2026-12-08 | missing | 1.000 |
-| 10 | [Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training](https://arxiv.org/abs/2612.13296) | 2026-12-08 | missing | 1.000 |
-| 11 | [Height-Aware World Modeling for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.13264) | 2026-12-08 | missing | 1.000 |
-| 12 | [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](https://arxiv.org/abs/2612.13258) | 2026-12-08 | missing | 1.000 |
-| 13 | [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) | 2026-12-08 | missing | 1.000 |
-| 14 | [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192) | 2026-12-08 | missing | 1.000 |
-| 15 | [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170) | 2026-12-08 | missing | 1.000 |
-| 16 | [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120) | 2026-12-08 | missing | 1.000 |
-| 17 | [ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049) | 2026-12-08 | missing | 1.000 |
-| 18 | [MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](https://arxiv.org/abs/2612.13011) | 2026-12-08 | missing | 1.000 |
-| 19 | [PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience](https://arxiv.org/abs/2612.13002) | 2026-12-08 | missing | 1.000 |
-| 20 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) | 2026-12-08 | missing | 1.000 |
+| 1 | [Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351) | 2026-12-09 | missing | 1.000 |
+| 2 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | 2026-12-09 | missing | 1.000 |
+| 3 | [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277) | 2026-12-09 | missing | 1.000 |
+| 4 | [RoboExam: A Shared-Task Benchmark for Robotic Components and Systems](https://arxiv.org/abs/2612.15228) | 2026-12-09 | missing | 1.000 |
+| 5 | [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](https://arxiv.org/abs/2612.15210) | 2026-12-09 | missing | 1.000 |
+| 6 | [Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208) | 2026-12-09 | missing | 1.000 |
+| 7 | [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199) | 2026-12-09 | missing | 1.000 |
+| 8 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177) | 2026-12-09 | missing | 1.000 |
+| 9 | [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069) | 2026-12-09 | missing | 1.000 |
+| 10 | [MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies](https://arxiv.org/abs/2612.14899) | 2026-12-09 | missing | 1.000 |
+| 11 | [PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886) | 2026-12-09 | missing | 1.000 |
+| 12 | [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](https://arxiv.org/abs/2612.14879) | 2026-12-09 | missing | 1.000 |
+| 13 | [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847) | 2026-12-09 | missing | 1.000 |
+| 14 | [PAD-WAM: Predict As Needed in World Action Model](https://arxiv.org/abs/2612.14844) | 2026-12-09 | missing | 1.000 |
+| 15 | [CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation](https://arxiv.org/abs/2612.14830) | 2026-12-09 | missing | 1.000 |
+| 16 | [FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation](https://arxiv.org/abs/2612.14717) | 2026-12-09 | missing | 1.000 |
+| 17 | [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) | 2026-12-09 | missing | 1.000 |
+| 18 | [DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions](https://arxiv.org/abs/2612.14623) | 2026-12-09 | missing | 1.000 |
+| 19 | [Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping](https://arxiv.org/abs/2612.14616) | 2026-12-09 | missing | 1.000 |
+| 20 | [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://arxiv.org/abs/2612.14607) | 2026-12-09 | missing | 1.000 |
 
 ## Rebuild
 
