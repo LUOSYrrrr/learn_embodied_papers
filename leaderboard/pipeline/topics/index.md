@@ -2,7 +2,7 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-12-12 10:13 UTC
+- Last updated: 2026-12-13 08:02 UTC
 - Total indexed papers: 6631
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
