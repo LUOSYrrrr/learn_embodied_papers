@@ -2,59 +2,59 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-12-23 23:48 UTC
-- Total indexed papers: 7015
+- Last updated: 2026-12-24 23:40 UTC
+- Total indexed papers: 7039
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
 ## Total Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | 2026-12-22 | missing | 1.000 |
-| 2 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738) | 2026-12-22 | missing | 1.000 |
-| 3 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691) | 2026-12-22 | missing | 1.000 |
-| 4 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657) | 2026-12-22 | missing | 1.000 |
-| 5 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619) | 2026-12-22 | missing | 1.000 |
-| 6 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) | 2026-12-22 | missing | 1.000 |
-| 7 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | 2026-12-22 | missing | 1.000 |
-| 8 | [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](https://arxiv.org/abs/2612.37531) | 2026-12-22 | missing | 1.000 |
-| 9 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | 2026-12-22 | missing | 1.000 |
-| 10 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | 2026-12-22 | missing | 1.000 |
-| 11 | [InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](https://arxiv.org/abs/2612.37219) | 2026-12-22 | missing | 1.000 |
-| 12 | [RGBMimic: Direct Humanoid Control from Monocular RGB Video](https://arxiv.org/abs/2612.37182) | 2026-12-22 | missing | 1.000 |
-| 13 | [Linker-IRIS: Imagined References for Interaction Synthesis](https://arxiv.org/abs/2612.37123) | 2026-12-22 | missing | 1.000 |
-| 14 | [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085) | 2026-12-22 | missing | 1.000 |
-| 15 | [Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079) | 2026-12-22 | missing | 1.000 |
-| 16 | [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032) | 2026-12-22 | missing | 1.000 |
-| 17 | [JEPA Dots 2: Toward General Physical Intelligence](https://arxiv.org/abs/2612.36972) | 2026-12-22 | missing | 1.000 |
-| 18 | [CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](https://arxiv.org/abs/2612.36925) | 2026-12-22 | missing | 1.000 |
-| 19 | [Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](https://arxiv.org/abs/2612.36909) | 2026-12-22 | missing | 1.000 |
-| 20 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](https://arxiv.org/abs/2612.36837) | 2026-12-22 | missing | 1.000 |
+| 1 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) | 2026-12-23 | missing | 1.000 |
+| 2 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744) | 2026-12-23 | missing | 1.000 |
+| 3 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639) | 2026-12-23 | missing | 1.000 |
+| 4 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582) | 2026-12-23 | missing | 1.000 |
+| 5 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492) | 2026-12-23 | missing | 1.000 |
+| 6 | [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252) | 2026-12-23 | missing | 1.000 |
+| 7 | [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | 2026-12-23 | missing | 1.000 |
+| 8 | [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | 2026-12-23 | missing | 1.000 |
+| 9 | [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) | 2026-12-23 | missing | 1.000 |
+| 10 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048) | 2026-12-23 | missing | 1.000 |
+| 11 | [SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow](https://arxiv.org/abs/2612.38982) | 2026-12-23 | missing | 1.000 |
+| 12 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | 2026-12-23 | missing | 1.000 |
+| 13 | [CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability](https://arxiv.org/abs/2612.38805) | 2026-12-23 | missing | 1.000 |
+| 14 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | 2026-12-23 | missing | 1.000 |
+| 15 | [Agent-Guided Reinforcement Learning for Robot Policy Improvement](https://arxiv.org/abs/2612.38679) | 2026-12-23 | missing | 1.000 |
+| 16 | [Not Your Average Joe: Role-Guided Robot Acclimation at Deployment](https://arxiv.org/abs/2612.38641) | 2026-12-23 | missing | 1.000 |
+| 17 | [Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning](https://arxiv.org/abs/2612.38580) | 2026-12-23 | missing | 1.000 |
+| 18 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) | 2026-12-23 | missing | 1.000 |
+| 19 | [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437) | 2026-12-23 | missing | 1.000 |
+| 20 | [Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation](https://arxiv.org/abs/2612.38396) | 2026-12-23 | missing | 1.000 |
 
 ## Hot Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | 2026-12-22 | missing | 0.999 |
-| 2 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738) | 2026-12-22 | missing | 0.999 |
-| 3 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691) | 2026-12-22 | missing | 0.999 |
-| 4 | [PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657) | 2026-12-22 | missing | 0.999 |
-| 5 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619) | 2026-12-22 | missing | 0.999 |
-| 6 | [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) | 2026-12-22 | missing | 0.999 |
-| 7 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | 2026-12-22 | missing | 0.999 |
-| 8 | [PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction](https://arxiv.org/abs/2612.37531) | 2026-12-22 | missing | 0.999 |
-| 9 | [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](https://arxiv.org/abs/2612.37328) | 2026-12-22 | missing | 0.999 |
-| 10 | [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227) | 2026-12-22 | missing | 0.999 |
-| 11 | [InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](https://arxiv.org/abs/2612.37219) | 2026-12-22 | missing | 0.999 |
-| 12 | [RGBMimic: Direct Humanoid Control from Monocular RGB Video](https://arxiv.org/abs/2612.37182) | 2026-12-22 | missing | 0.999 |
-| 13 | [Linker-IRIS: Imagined References for Interaction Synthesis](https://arxiv.org/abs/2612.37123) | 2026-12-22 | missing | 0.999 |
-| 14 | [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085) | 2026-12-22 | missing | 0.999 |
-| 15 | [Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079) | 2026-12-22 | missing | 0.999 |
-| 16 | [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032) | 2026-12-22 | missing | 0.999 |
-| 17 | [JEPA Dots 2: Toward General Physical Intelligence](https://arxiv.org/abs/2612.36972) | 2026-12-22 | missing | 0.999 |
-| 18 | [CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](https://arxiv.org/abs/2612.36925) | 2026-12-22 | missing | 0.999 |
-| 19 | [Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](https://arxiv.org/abs/2612.36909) | 2026-12-22 | missing | 0.999 |
-| 20 | [WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur](https://arxiv.org/abs/2612.36837) | 2026-12-22 | missing | 0.999 |
+| 1 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) | 2026-12-23 | missing | 0.999 |
+| 2 | [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744) | 2026-12-23 | missing | 0.999 |
+| 3 | [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639) | 2026-12-23 | missing | 0.999 |
+| 4 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582) | 2026-12-23 | missing | 0.999 |
+| 5 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492) | 2026-12-23 | missing | 0.999 |
+| 6 | [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252) | 2026-12-23 | missing | 0.999 |
+| 7 | [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | 2026-12-23 | missing | 0.999 |
+| 8 | [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | 2026-12-23 | missing | 0.999 |
+| 9 | [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) | 2026-12-23 | missing | 0.999 |
+| 10 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048) | 2026-12-23 | missing | 0.999 |
+| 11 | [SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow](https://arxiv.org/abs/2612.38982) | 2026-12-23 | missing | 0.999 |
+| 12 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | 2026-12-23 | missing | 0.999 |
+| 13 | [CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability](https://arxiv.org/abs/2612.38805) | 2026-12-23 | missing | 0.999 |
+| 14 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | 2026-12-23 | missing | 0.999 |
+| 15 | [Agent-Guided Reinforcement Learning for Robot Policy Improvement](https://arxiv.org/abs/2612.38679) | 2026-12-23 | missing | 0.999 |
+| 16 | [Not Your Average Joe: Role-Guided Robot Acclimation at Deployment](https://arxiv.org/abs/2612.38641) | 2026-12-23 | missing | 0.999 |
+| 17 | [Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning](https://arxiv.org/abs/2612.38580) | 2026-12-23 | missing | 0.999 |
+| 18 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) | 2026-12-23 | missing | 0.999 |
+| 19 | [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437) | 2026-12-23 | missing | 0.999 |
+| 20 | [Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation](https://arxiv.org/abs/2612.38396) | 2026-12-23 | missing | 0.999 |
 
 ## Rebuild
 
