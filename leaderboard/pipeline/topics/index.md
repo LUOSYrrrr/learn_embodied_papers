@@ -2,59 +2,59 @@
 
 Personal paper leaderboard covering robot world models (WAM), humanoid loco-manipulation, dexterous manipulation, and vision-language-action models. Built from arXiv metadata and Google Scholar citations.
 
-- Last updated: 2026-12-31 00:33 UTC
-- Total indexed papers: 7182
+- Last updated: 2027-01-01 00:52 UTC
+- Total indexed papers: 7208
 - Data sources: arXiv for discovery, citation cache for enrichment.
 
 ## Total Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147) | 2026-12-29 | missing | 1.000 |
-| 2 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | 2026-12-29 | missing | 1.000 |
-| 3 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | 2026-12-29 | missing | 1.000 |
-| 4 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953) | 2026-12-29 | missing | 1.000 |
-| 5 | [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951) | 2026-12-29 | missing | 1.000 |
-| 6 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | 2026-12-29 | missing | 1.000 |
-| 7 | [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | 2026-12-29 | missing | 1.000 |
-| 8 | [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](https://arxiv.org/abs/2612.46840) | 2026-12-29 | missing | 1.000 |
-| 9 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | 2026-12-29 | missing | 1.000 |
-| 10 | [OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree](https://arxiv.org/abs/2612.46645) | 2026-12-29 | missing | 1.000 |
-| 11 | [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | 2026-12-29 | missing | 1.000 |
-| 12 | [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | 2026-12-29 | missing | 1.000 |
-| 13 | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | 2026-12-29 | missing | 1.000 |
-| 14 | [Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand](https://arxiv.org/abs/2612.46347) | 2026-12-29 | missing | 1.000 |
-| 15 | [Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275) | 2026-12-29 | missing | 1.000 |
-| 16 | [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | 2026-12-29 | missing | 1.000 |
-| 17 | [ED-WAM: Execution-Aware Adaptive Denoising for World Action Models](https://arxiv.org/abs/2612.46225) | 2026-12-29 | missing | 1.000 |
-| 18 | [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | 2026-12-29 | missing | 1.000 |
-| 19 | [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) | 2026-12-29 | missing | 1.000 |
-| 20 | [TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation](https://arxiv.org/abs/2612.46047) | 2026-12-29 | missing | 1.000 |
+| 1 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | 2026-12-30 | missing | 1.000 |
+| 2 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114) | 2026-12-30 | missing | 1.000 |
+| 3 | [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) | 2026-12-30 | missing | 1.000 |
+| 4 | [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739) | 2026-12-30 | missing | 1.000 |
+| 5 | [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](https://arxiv.org/abs/2612.48625) | 2026-12-30 | missing | 1.000 |
+| 6 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | 2026-12-30 | missing | 1.000 |
+| 7 | [Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464) | 2026-12-30 | missing | 1.000 |
+| 8 | [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454) | 2026-12-30 | missing | 1.000 |
+| 9 | [Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327) | 2026-12-30 | missing | 1.000 |
+| 10 | [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262) | 2026-12-30 | missing | 1.000 |
+| 11 | [Test-Time Morphology Adaptation for Shared Model-Based Control](https://arxiv.org/abs/2612.48252) | 2026-12-30 | missing | 1.000 |
+| 12 | [Adversarially Robust Failure Monitoring for Vision--Language--Action Policies](https://arxiv.org/abs/2612.48217) | 2026-12-30 | missing | 1.000 |
+| 13 | [ESD: Beyond Data and Model Scaling for Embodied Self-Driving](https://arxiv.org/abs/2612.48132) | 2026-12-30 | missing | 1.000 |
+| 14 | [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085) | 2026-12-30 | missing | 1.000 |
+| 15 | [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) | 2026-12-30 | missing | 1.000 |
+| 16 | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) | 2026-12-30 | missing | 1.000 |
+| 17 | [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | 2026-12-30 | missing | 1.000 |
+| 18 | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800) | 2026-12-30 | missing | 1.000 |
+| 19 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | 2026-12-30 | missing | 1.000 |
+| 20 | [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](https://arxiv.org/abs/2612.47704) | 2026-12-30 | missing | 1.000 |
 
 ## Hot Ranking
 
 | Rank | Title | Published | Citations | Score |
 | --- | --- | --- | --- | --- |
-| 1 | [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147) | 2026-12-29 | missing | 0.999 |
-| 2 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | 2026-12-29 | missing | 0.999 |
-| 3 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | 2026-12-29 | missing | 0.999 |
-| 4 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953) | 2026-12-29 | missing | 0.999 |
-| 5 | [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951) | 2026-12-29 | missing | 0.999 |
-| 6 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | 2026-12-29 | missing | 0.999 |
-| 7 | [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | 2026-12-29 | missing | 0.999 |
-| 8 | [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](https://arxiv.org/abs/2612.46840) | 2026-12-29 | missing | 0.999 |
-| 9 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | 2026-12-29 | missing | 0.999 |
-| 10 | [OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree](https://arxiv.org/abs/2612.46645) | 2026-12-29 | missing | 0.999 |
-| 11 | [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | 2026-12-29 | missing | 0.999 |
-| 12 | [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | 2026-12-29 | missing | 0.999 |
-| 13 | [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | 2026-12-29 | missing | 0.999 |
-| 14 | [Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand](https://arxiv.org/abs/2612.46347) | 2026-12-29 | missing | 0.999 |
-| 15 | [Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275) | 2026-12-29 | missing | 0.999 |
-| 16 | [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | 2026-12-29 | missing | 0.999 |
-| 17 | [ED-WAM: Execution-Aware Adaptive Denoising for World Action Models](https://arxiv.org/abs/2612.46225) | 2026-12-29 | missing | 0.999 |
-| 18 | [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | 2026-12-29 | missing | 0.999 |
-| 19 | [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) | 2026-12-29 | missing | 0.999 |
-| 20 | [TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation](https://arxiv.org/abs/2612.46047) | 2026-12-29 | missing | 0.999 |
+| 1 | [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157) | 2026-12-30 | missing | 0.999 |
+| 2 | [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114) | 2026-12-30 | missing | 0.999 |
+| 3 | [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) | 2026-12-30 | missing | 0.999 |
+| 4 | [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739) | 2026-12-30 | missing | 0.999 |
+| 5 | [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](https://arxiv.org/abs/2612.48625) | 2026-12-30 | missing | 0.999 |
+| 6 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | 2026-12-30 | missing | 0.999 |
+| 7 | [Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464) | 2026-12-30 | missing | 0.999 |
+| 8 | [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454) | 2026-12-30 | missing | 0.999 |
+| 9 | [Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327) | 2026-12-30 | missing | 0.999 |
+| 10 | [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262) | 2026-12-30 | missing | 0.999 |
+| 11 | [Test-Time Morphology Adaptation for Shared Model-Based Control](https://arxiv.org/abs/2612.48252) | 2026-12-30 | missing | 0.999 |
+| 12 | [Adversarially Robust Failure Monitoring for Vision--Language--Action Policies](https://arxiv.org/abs/2612.48217) | 2026-12-30 | missing | 0.999 |
+| 13 | [ESD: Beyond Data and Model Scaling for Embodied Self-Driving](https://arxiv.org/abs/2612.48132) | 2026-12-30 | missing | 0.999 |
+| 14 | [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085) | 2026-12-30 | missing | 0.999 |
+| 15 | [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) | 2026-12-30 | missing | 0.999 |
+| 16 | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) | 2026-12-30 | missing | 0.999 |
+| 17 | [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | 2026-12-30 | missing | 0.999 |
+| 18 | [TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800) | 2026-12-30 | missing | 0.999 |
+| 19 | [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | 2026-12-30 | missing | 0.999 |
+| 20 | [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](https://arxiv.org/abs/2612.47704) | 2026-12-30 | missing | 0.999 |
 
 ## Rebuild
 
